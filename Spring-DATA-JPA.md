@@ -27,23 +27,42 @@ CascadeType.ALL
 -------------------------------------------------分割线---------------------------------------------------------
 接口约定命名规则
 And
+
 Or
+
 IS,Equals
+
 Between
+
 lessThan
+
 lessThanEquals
+
 GreaterThan
+
 GreaterThanEquals
+
 After
+
 Before
+
 IsNull
+
 Like
+
 Not
+
 In
+
 Notin
+
 True
+
 False
+
 StartingWisth        查询以X开头
+
 EndingWith           查询以X结尾
+
 Containing           查询以含X的结果
 
