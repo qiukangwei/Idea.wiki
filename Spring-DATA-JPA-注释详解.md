@@ -26,6 +26,4 @@ delete() 方法用于删除指定数据，由于delete方法删除的是实体�
 
 @Transactional 配置方法的自定义事务级别 
 
-@Modifying 定义事务为修改 
-
 @CacheEvict(cacheNames=”secondlevels”,allEntries = true) 清楚所有缓存使删除的数据更新
